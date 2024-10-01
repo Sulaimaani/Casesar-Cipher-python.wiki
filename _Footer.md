@@ -1,7 +1,3 @@
----
-
-## Footer
-
 Thank you for visiting the **Caesar Cipher Python** project! We hope you find this tool useful and educational. 
 
 ### Follow Us
