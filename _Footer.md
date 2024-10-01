@@ -1,7 +1,3 @@
-Certainly! Here’s a footer section you can add to the bottom of your GitHub Wiki page for the Caesar Cipher project. The footer can provide additional context and links, as well as encourage user engagement.
-
-### Footer
-
 ---
 
 ## Footer
