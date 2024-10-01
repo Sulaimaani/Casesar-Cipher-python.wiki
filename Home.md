@@ -1,5 +1,3 @@
-Here’s a structured outline for a GitHub Wiki page for your Caesar Cipher project. This can help users understand the project in depth and provide clear guidance on usage and implementation.
-
 ### GitHub Wiki for Caesar Cipher Python
 
 ---
